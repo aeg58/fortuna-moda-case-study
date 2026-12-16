@@ -2,10 +2,10 @@
 
 # Fortuna Moda — Sohbetten Kargoya Sipariş Paneli
 
-**WhatsApp ve Instagram DM siparişlerini kontrol edilmiş DHL eCommerce gönderilerine çevirir; etiketler doğrudan panelden basılır**
+**Yapıştırılan WhatsApp ve Instagram DM siparişlerini kontrol edilmiş DHL eCommerce gönderilerine çevirir; etiketler doğrudan panelden basılır**
 
 ![Durum](https://img.shields.io/badge/panel-Ekim%202026'dan%20beri%20canl%C4%B1da-2e7d32)
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-v1.30.0%20·%204%20Kas%C4%B1m%202026-455a64)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-v1.30.1%20·%206%20Kas%C4%B1m%202026-455a64)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white)
@@ -30,12 +30,12 @@ Black Wool Project · **Project Lead & Developer** · [English](README.md)
 | | |
 |---|---|
 | **Müşteri** | Fortuna Moda — WhatsApp ve Instagram DM'den satış yapan, kapıda ödemeli giyim markası |
-| **Akış** | Sohbeti yapıştır ya da ekran görüntüsü bırak → alanlar okunur → işletme kontrol edip onaylar → DHL kaydı ve etiket |
+| **Akış** | Sohbeti yapıştır ya da ekran görüntüsü bırak → alanlar okunur → işletme kontrol edip onaylar → DHL kaydı ve etiket. Sohbeti işletme yapıştırır; panel WhatsApp'a ya da Instagram'a bağlı değildir |
 | **Okuma doğruluğu** | 24 sohbetlik ölçüm setinde model okuyucuyla ad, adres ve tutar 24/24; bütün okuyucularda **0 "yanlış ama kesin"** |
-| **Durum** | Panel Ekim 2026'dan beri kendi sunucusunda canlı (v1.30.0). 2 Kasım 2026'dan beri işletmenin gerçek DHL eCommerce hesabına bağlı; ilk gerçek siparişler gönderildi ve etiketleri dükkânda panelden basıldı |
-| **Kod tabanı** | 11 model · ~12.300 satır TypeScript · 56 sınav dosyası / 453 sınav durumu · ana dalda 464 commit |
+| **Durum** | Panel Ekim 2026'dan beri kendi sunucusunda canlı (v1.30.1). 2 Kasım 2026'dan beri işletmenin gerçek DHL eCommerce hesabına bağlı; ilk gerçek siparişler gönderildi ve etiketleri dükkânda panelden basıldı |
+| **Kod tabanı** | 11 model · ~12.300 satır TypeScript · 56 sınav dosyası / 453 sınav durumu · ana dalda 476 commit |
 
-<sub>Kod tabanı sayıları 6 Kasım 2026'da depodan ölçüldü (ilk yayın 28 Ekim: v1.12.1, 236 sınav). Ölçüm seti uydurma sohbetlerden oluşuyor, gerçek müşterilerden değil.</sub>
+<sub>Kod tabanı sayıları 16 Aralık 2026'da ana daldan ölçüldü (ilk yayın 28 Ekim: v1.12.1, 236 sınav). Ölçüm seti uydurma sohbetlerden oluşuyor, gerçek müşterilerden değil.</sub>
 
 ---
 

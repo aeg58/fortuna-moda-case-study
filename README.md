@@ -2,10 +2,10 @@
 
 # Fortuna Moda — Chat-to-Shipment Order Panel
 
-**Turns WhatsApp and Instagram DM orders into checked DHL eCommerce shipments, with labels printed straight from the panel**
+**Turns pasted WhatsApp and Instagram DM orders into checked DHL eCommerce shipments, with labels printed straight from the panel**
 
 ![Status](https://img.shields.io/badge/panel-live%20since%20Oct%202026-2e7d32)
-![Release](https://img.shields.io/badge/release-v1.30.0%20·%204%20Nov%202026-455a64)
+![Release](https://img.shields.io/badge/release-v1.30.1%20·%206%20Nov%202026-455a64)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white)
@@ -30,12 +30,12 @@ Black Wool Project · **Project Lead & Developer** · [Türkçe](README.tr.md)
 | | |
 |---|---|
 | **Client** | Fortuna Moda — clothing brand selling through WhatsApp and Instagram DMs, cash on delivery |
-| **Flow** | Paste the chat or drop a screenshot → fields are read → the business checks and approves → DHL consignment and label |
+| **Flow** | Paste the chat or drop a screenshot → fields are read → the business checks and approves → DHL consignment and label. Chats are pasted by the business; the panel is not connected to WhatsApp or Instagram |
 | **Reading accuracy** | On a 24-conversation evaluation set: name, address and amount 24/24 with the model reader, **0 confidently-wrong values** for every reader |
-| **Status** | Panel live on its own server since Oct 2026 (v1.30.0). Connected to the business's real DHL eCommerce account since 2 Nov 2026; the first real orders were shipped and their labels printed in the shop from the panel |
-| **Codebase** | 11 models · ~12,300 lines of TypeScript · 56 test files / 453 test cases · 464 commits on the main branch |
+| **Status** | Panel live on its own server since Oct 2026 (v1.30.1). Connected to the business's real DHL eCommerce account since 2 Nov 2026; the first real orders were shipped and their labels printed in the shop from the panel |
+| **Codebase** | 11 models · ~12,300 lines of TypeScript · 56 test files / 453 test cases · 476 commits on the main branch |
 
-<sub>Codebase figures measured from the repository on 6 Nov 2026 (first published 28 Oct: v1.12.1, 236 tests). The evaluation set is made of invented conversations, not real customers.</sub>
+<sub>Codebase figures measured from the main branch on 16 Dec 2026 (first published 28 Oct: v1.12.1, 236 tests). The evaluation set is made of invented conversations, not real customers.</sub>
 
 ---
 
