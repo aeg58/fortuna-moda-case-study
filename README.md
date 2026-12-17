@@ -55,8 +55,8 @@ cannot, and make every doubtful field impossible to miss** before a shipment is 
 |---|---|
 | **New order from text** | Paste messages copied from WhatsApp (iPhone and Android formats, multi-line messages); the text is split into messages and the sender of each is identified |
 | **New order from screenshots** | Drop one or more chat screenshots; text is extracted by a local OCR model and goes through the same reading pipeline |
-| **Check & approve** | Every field is shown as *certain* or *check this*; the business corrects and approves — nothing is shipped without a human approval |
-| **Shipment** | Approval sends the order to DHL in seconds; the barcode and label are requested in the background two minutes later, with retries. Label preview, status timeline and an hourly DHL status reader |
+| **Check & approve** | Every field is shown as *certain* or *check this*; flagged fields are listed again on the check screen and the approve button changes to "checked, create the shipment". The business corrects and approves — no DHL consignment is created without a human approval |
+| **Shipment** | Approval sends the order to DHL in seconds; the barcode and label are requested in the background two minutes later, with retries. Label preview, status timeline and an hourly DHL status reader; cancelling a shipment in the panel cancels it at DHL as well |
 | **Printing** | Labels go straight to the shop's thermal printer through QZ Tray — one by one or in bulk, with "printed" tracking and no print dialog. Letters the printer's font cannot print (İ, Ğ, Ş) are converted on the label |
 | **Orders & summary** | One status strip whose cards also filter the list, 14-day bar charts, cash-on-delivery totals; search across name, phone, product, size, amount, address and order no |
 | **Customers** | Every customer with order count, total and last order; one tap shows all their orders with products |
