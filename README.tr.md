@@ -55,8 +55,8 @@ uydurma ve gönderi açılmadan önce şüpheli her alanı gözden kaçırılama
 |---|---|
 | **Metinden yeni sipariş** | WhatsApp'tan kopyalanan mesajları yapıştır (iPhone ve Android biçimleri, çok satırlı mesajlar); metin mesajlara ayrılır, her mesajın göndereni bulunur |
 | **Ekran görüntüsünden yeni sipariş** | Bir ya da birkaç sohbet görüntüsü bırak; metin yerel bir OCR modeliyle çıkarılır ve aynı okuma hattından geçer |
-| **Kontrol ve onay** | Her alan *kesin* ya da *kontrol edin* diye gösterilir; işletme düzeltir ve onaylar — insan onayı olmadan hiçbir şey kargoya gitmez |
-| **Gönderi** | Onay siparişi saniyeler içinde DHL'e aktarır; barkod ve etiket iki dakika sonra arka planda, yeniden denemeyle istenir. Etiket önizlemesi, durum çizelgesi, saatlik DHL durum okuyucu |
+| **Kontrol ve onay** | Her alan *kesin* ya da *kontrol edin* diye gösterilir; işaretli alanlar kontrol ekranında yeniden listelenir ve onay düğmesi "Kontrol ettim, kaydı aç" olur. İşletme düzeltir ve onaylar — insan onayı olmadan DHL'de kayıt açılmaz |
+| **Gönderi** | Onay siparişi saniyeler içinde DHL'e aktarır; barkod ve etiket iki dakika sonra arka planda, yeniden denemeyle istenir. Etiket önizlemesi, durum çizelgesi, saatlik DHL durum okuyucu; panelde kargoyu iptal etmek DHL'de de iptal eder |
 | **Yazdırma** | Etiketler QZ Tray ile doğrudan dükkânın termal yazıcısına gider — tek tek ya da toplu, "basıldı" takibiyle, yazdırma penceresi açılmadan. Yazıcının yazı tipinin basamadığı harfler (İ, Ğ, Ş) etikette çevrilir |
 | **Siparişler ve özet** | Kartları aynı zamanda süzgeç olan tek durum şeridi, 14 günlük çubuk grafikler, kapıda tahsilat toplamları; ad, telefon, ürün, beden, tutar, adres ve sipariş no'da arama |
 | **Müşteriler** | Her müşterinin sipariş sayısı, toplamı ve son siparişi; tek dokunuşla bütün siparişleri ürünleriyle |
